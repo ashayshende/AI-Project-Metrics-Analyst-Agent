@@ -8,7 +8,6 @@ The AI Project Metrics Analyst Agent includes the following key features:
 ### 1. Natural Language Question Answering
 
 Users can ask project metrics questions in plain English, such as:
-
 - Which components have the highest number of production defects?
 - Which assignee has the highest open workload?
 - Which sprint had the lowest velocity?
@@ -21,12 +20,7 @@ The agent converts these business questions into structured analysis steps.
 ### 2. Schema-Grounded Reasoning
 
 The agent is grounded in the available CSV schema. The schema acts as the single source of truth for:
-
-- Available CSV files
-- Column names
-- Column meanings
-- Relevant relationships between datasets
-
+Available CSV files, Column names, Column meanings, Relevant relationships between datasets
 This reduces the risk of the LLM inventing unavailable files, columns, or data fields.
 
 ---
@@ -34,13 +28,7 @@ This reduces the risk of the LLM inventing unavailable files, columns, or data f
 ### 3. Hallucination Reduction Through Guardrails
 
 The solution is designed to reduce LLM hallucination by enforcing rules such as:
-
-- Use only the provided CSV files.
-- Use only columns present in the schema.
-- Do not fabricate metrics, values, or business conclusions.
-- Generate answers only from executed code results.
-- Validate plans before generating code.
-
+Use only the provided CSV files, Use only columns present in the schema, Do not fabricate metrics, values, or business conclusions, Generate answers only from executed code results, Validate plans before generating code.
 This makes the agent more reliable than a direct “question-to-code” LLM call.
 
 ---
@@ -48,15 +36,7 @@ This makes the agent more reliable than a direct “question-to-code” LLM call
 ### 4. Multi-Node Agentic Workflow
 
 The solution uses a structured multi-node workflow instead of a single LLM prompt. Each node has a specific responsibility:
-
-- Question classification
-- Planning
-- Plan validation
-- Replanning
-- Code generation
-- Code evaluation
-- Code execution
-- Final analysis generation
+Question classification --> Planning --> Plan validation --> Replanning --> Code generation --> Code evaluation --> Code execution --> Final analysis generation
 
 This separation improves reliability, maintainability, and debugging.
 
@@ -65,14 +45,7 @@ This separation improves reliability, maintainability, and debugging.
 ### 5. Question Classification
 
 The agent first classifies the user question into a project analytics category. This helps the planner understand the type of analysis required, such as:
-
-- Defect analysis
-- Workload analysis
-- Velocity analysis
-- Backlog analysis
-- Release analysis
-- Capacity analysis
-- Trend analysis
+Defect analysis, Workload analysis, Velocity analysis, Backlog analysis, Release analysis, Capacity analysis, Trend analysis
 
 ---
 
