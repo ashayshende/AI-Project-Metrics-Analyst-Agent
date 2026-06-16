@@ -1,0 +1,121 @@
+note_id,date,meeting_type,team_member,yesterday_update,today_plan,blocker,recommended_followup
+NOTE-0001,2026-01-20,Risk Review,Lisa Chen,Validated defect fix,Update status report,Waiting for API details,Discuss in scrum of scrums
+NOTE-0002,2026-02-14,Scrum of Scrums,Sofia Garcia,Prepared deployment notes,Complete code review,Waiting for API details,PM follow-up required
+NOTE-0003,2026-04-08,Scrum of Scrums,Anika Desai,Completed assigned story,Follow up on dependency,None,PM follow-up required
+NOTE-0004,2026-03-24,Risk Review,Sofia Garcia,Validated defect fix,Update status report,Vendor response delayed,Escalate if not resolved in 2 days
+NOTE-0005,2026-01-12,Risk Review,Jordan Smith,Completed assigned story,Follow up on dependency,None,No action
+NOTE-0006,2026-02-10,Daily Standup,Anika Desai,Prepared deployment notes,Follow up on dependency,Security approval pending,PM follow-up required
+NOTE-0007,2026-02-14,Risk Review,Neha Rao,Continued development,Work on next story,None,Discuss in scrum of scrums
+NOTE-0008,2026-01-21,Sprint Planning,Neha Rao,Updated test cases,Update status report,Security approval pending,Discuss in scrum of scrums
+NOTE-0009,2026-02-08,Daily Standup,Victor Nguyen,Validated defect fix,Follow up on dependency,Test data unavailable,Discuss in scrum of scrums
+NOTE-0010,2026-03-11,Risk Review,Carlos Vega,Prepared deployment notes,Work on next story,QA environment unstable,Discuss in scrum of scrums
+NOTE-0011,2026-05-11,Scrum of Scrums,Maya Patel,Continued development,Complete code review,Test data unavailable,PM follow-up required
+NOTE-0012,2026-02-10,Daily Standup,Priya Shah,Completed assigned story,Follow up on dependency,Vendor response delayed,Escalate if not resolved in 2 days
+NOTE-0013,2026-06-11,Scrum of Scrums,Neha Rao,Validated defect fix,Complete code review,Waiting for API details,Escalate if not resolved in 2 days
+NOTE-0014,2026-03-30,Risk Review,Maya Patel,Continued development,Retest defect,Security approval pending,Discuss in scrum of scrums
+NOTE-0015,2026-04-10,Daily Standup,Ahmed Khan,Updated test cases,Work on next story,Waiting for API details,PM follow-up required
+NOTE-0016,2026-02-20,Daily Standup,Aarav Mehta,Continued development,Complete code review,Waiting for API details,Discuss in scrum of scrums
+NOTE-0017,2026-03-28,Sprint Planning,Aarav Mehta,Updated test cases,Retest defect,Test data unavailable,PM follow-up required
+NOTE-0018,2026-06-14,Sprint Planning,Victor Nguyen,Updated test cases,Complete code review,Test data unavailable,Discuss in scrum of scrums
+NOTE-0019,2026-06-13,Sprint Planning,Ethan Miller,Completed assigned story,Retest defect,Test data unavailable,Escalate if not resolved in 2 days
+NOTE-0020,2026-04-01,Risk Review,Anika Desai,Validated defect fix,Follow up on dependency,Waiting for API details,Discuss in scrum of scrums
+NOTE-0021,2026-01-29,Risk Review,Ahmed Khan,Completed assigned story,Retest defect,QA environment unstable,Discuss in scrum of scrums
+NOTE-0022,2026-06-18,Scrum of Scrums,Aarav Mehta,Completed assigned story,Complete code review,Test data unavailable,Discuss in scrum of scrums
+NOTE-0023,2026-02-02,Risk Review,Neha Rao,Continued development,Retest defect,Test data unavailable,Escalate if not resolved in 2 days
+NOTE-0024,2026-04-30,Daily Standup,Sofia Garcia,Prepared deployment notes,Complete code review,Test data unavailable,Discuss in scrum of scrums
+NOTE-0025,2026-05-15,Scrum of Scrums,Priya Shah,Completed assigned story,Complete code review,Waiting for API details,Escalate if not resolved in 2 days
+NOTE-0026,2026-05-19,Daily Standup,Lisa Chen,Prepared deployment notes,Retest defect,Waiting for API details,PM follow-up required
+NOTE-0027,2026-05-20,Scrum of Scrums,Carlos Vega,Completed assigned story,Complete code review,QA environment unstable,PM follow-up required
+NOTE-0028,2026-02-12,Sprint Planning,Ravi Kulkarni,Continued development,Retest defect,Test data unavailable,No action
+NOTE-0029,2026-04-17,Sprint Planning,Ethan Miller,Updated test cases,Follow up on dependency,Security approval pending,Escalate if not resolved in 2 days
+NOTE-0030,2026-02-08,Daily Standup,Maya Patel,Completed assigned story,Retest defect,QA environment unstable,Escalate if not resolved in 2 days
+NOTE-0031,2026-02-27,Daily Standup,Anika Desai,Completed assigned story,Follow up on dependency,Vendor response delayed,PM follow-up required
+NOTE-0032,2026-02-10,Scrum of Scrums,Daniel Kim,Updated test cases,Complete code review,Waiting for API details,Discuss in scrum of scrums
+NOTE-0033,2026-04-15,Scrum of Scrums,Lisa Chen,Validated defect fix,Work on next story,Waiting for API details,PM follow-up required
+NOTE-0034,2026-03-16,Daily Standup,Carlos Vega,Prepared deployment notes,Complete code review,Security approval pending,PM follow-up required
+NOTE-0035,2026-04-28,Risk Review,Carlos Vega,Validated defect fix,Work on next story,Vendor response delayed,No action
+NOTE-0036,2026-05-18,Daily Standup,Ethan Miller,Prepared deployment notes,Follow up on dependency,Test data unavailable,PM follow-up required
+NOTE-0037,2026-04-27,Sprint Planning,Ethan Miller,Continued development,Work on next story,None,Escalate if not resolved in 2 days
+NOTE-0038,2026-03-15,Risk Review,Aarav Mehta,Completed assigned story,Follow up on dependency,Security approval pending,Discuss in scrum of scrums
+NOTE-0039,2026-06-03,Sprint Planning,Carlos Vega,Validated defect fix,Complete code review,Vendor response delayed,No action
+NOTE-0040,2026-01-27,Risk Review,Maya Patel,Continued development,Follow up on dependency,Test data unavailable,Discuss in scrum of scrums
+NOTE-0041,2026-04-22,Daily Standup,Aarav Mehta,Validated defect fix,Retest defect,Vendor response delayed,Escalate if not resolved in 2 days
+NOTE-0042,2026-06-17,Sprint Planning,Ravi Kulkarni,Validated defect fix,Retest defect,QA environment unstable,No action
+NOTE-0043,2026-01-08,Sprint Planning,Neha Rao,Continued development,Update status report,Vendor response delayed,Discuss in scrum of scrums
+NOTE-0044,2026-03-02,Risk Review,Lisa Chen,Completed assigned story,Follow up on dependency,Security approval pending,Discuss in scrum of scrums
+NOTE-0045,2026-06-09,Sprint Planning,Ravi Kulkarni,Completed assigned story,Update status report,Vendor response delayed,No action
+NOTE-0046,2026-06-05,Daily Standup,Victor Nguyen,Prepared deployment notes,Work on next story,Vendor response delayed,No action
+NOTE-0047,2026-03-07,Sprint Planning,Meera Iyer,Updated test cases,Work on next story,Test data unavailable,Escalate if not resolved in 2 days
+NOTE-0048,2026-06-19,Sprint Planning,Jordan Smith,Prepared deployment notes,Update status report,Security approval pending,No action
+NOTE-0049,2026-04-17,Sprint Planning,Victor Nguyen,Completed assigned story,Complete code review,Vendor response delayed,PM follow-up required
+NOTE-0050,2026-01-11,Daily Standup,Ahmed Khan,Validated defect fix,Follow up on dependency,QA environment unstable,No action
+NOTE-0051,2026-05-01,Risk Review,Victor Nguyen,Validated defect fix,Retest defect,QA environment unstable,PM follow-up required
+NOTE-0052,2026-03-16,Risk Review,Daniel Kim,Updated test cases,Retest defect,None,PM follow-up required
+NOTE-0053,2026-02-27,Risk Review,Ravi Kulkarni,Updated test cases,Retest defect,Test data unavailable,PM follow-up required
+NOTE-0054,2026-05-12,Risk Review,Victor Nguyen,Validated defect fix,Update status report,None,PM follow-up required
+NOTE-0055,2026-03-27,Daily Standup,Victor Nguyen,Completed assigned story,Follow up on dependency,QA environment unstable,Escalate if not resolved in 2 days
+NOTE-0056,2026-06-13,Scrum of Scrums,Daniel Kim,Updated test cases,Complete code review,Vendor response delayed,Escalate if not resolved in 2 days
+NOTE-0057,2026-05-09,Sprint Planning,Meera Iyer,Validated defect fix,Complete code review,QA environment unstable,PM follow-up required
+NOTE-0058,2026-03-28,Scrum of Scrums,Aarav Mehta,Prepared deployment notes,Retest defect,None,Escalate if not resolved in 2 days
+NOTE-0059,2026-05-28,Sprint Planning,Ravi Kulkarni,Prepared deployment notes,Work on next story,Waiting for API details,PM follow-up required
+NOTE-0060,2026-01-28,Sprint Planning,Neha Rao,Validated defect fix,Complete code review,Vendor response delayed,Escalate if not resolved in 2 days
+NOTE-0061,2026-05-21,Scrum of Scrums,Meera Iyer,Updated test cases,Work on next story,Security approval pending,Escalate if not resolved in 2 days
+NOTE-0062,2026-06-11,Risk Review,Lisa Chen,Continued development,Follow up on dependency,None,No action
+NOTE-0063,2026-03-08,Risk Review,Ravi Kulkarni,Completed assigned story,Follow up on dependency,Waiting for API details,PM follow-up required
+NOTE-0064,2026-03-02,Sprint Planning,Priya Shah,Continued development,Complete code review,Waiting for API details,No action
+NOTE-0065,2026-03-21,Sprint Planning,Priya Shah,Updated test cases,Follow up on dependency,None,PM follow-up required
+NOTE-0066,2026-04-20,Sprint Planning,Carlos Vega,Prepared deployment notes,Follow up on dependency,Test data unavailable,Escalate if not resolved in 2 days
+NOTE-0067,2026-04-08,Sprint Planning,Jordan Smith,Validated defect fix,Retest defect,QA environment unstable,PM follow-up required
+NOTE-0068,2026-03-27,Daily Standup,Ravi Kulkarni,Continued development,Retest defect,QA environment unstable,PM follow-up required
+NOTE-0069,2026-05-22,Daily Standup,Lisa Chen,Prepared deployment notes,Follow up on dependency,Waiting for API details,Escalate if not resolved in 2 days
+NOTE-0070,2026-01-31,Scrum of Scrums,Jordan Smith,Validated defect fix,Update status report,Test data unavailable,PM follow-up required
+NOTE-0071,2026-05-04,Daily Standup,Ethan Miller,Updated test cases,Update status report,Test data unavailable,Discuss in scrum of scrums
+NOTE-0072,2026-05-12,Daily Standup,Lisa Chen,Continued development,Work on next story,Security approval pending,Discuss in scrum of scrums
+NOTE-0073,2026-05-28,Risk Review,Ahmed Khan,Updated test cases,Complete code review,None,No action
+NOTE-0074,2026-04-05,Risk Review,Neha Rao,Prepared deployment notes,Retest defect,Vendor response delayed,No action
+NOTE-0075,2026-06-07,Scrum of Scrums,Daniel Kim,Updated test cases,Complete code review,Security approval pending,Discuss in scrum of scrums
+NOTE-0076,2026-03-25,Risk Review,Ravi Kulkarni,Validated defect fix,Complete code review,Vendor response delayed,Discuss in scrum of scrums
+NOTE-0077,2026-02-10,Risk Review,Jordan Smith,Completed assigned story,Update status report,Test data unavailable,No action
+NOTE-0078,2026-04-06,Daily Standup,Lisa Chen,Prepared deployment notes,Work on next story,None,Discuss in scrum of scrums
+NOTE-0079,2026-02-15,Scrum of Scrums,Maya Patel,Prepared deployment notes,Complete code review,Waiting for API details,PM follow-up required
+NOTE-0080,2026-01-12,Daily Standup,Ahmed Khan,Validated defect fix,Work on next story,Security approval pending,No action
+NOTE-0081,2026-04-18,Sprint Planning,Lisa Chen,Updated test cases,Follow up on dependency,Vendor response delayed,Discuss in scrum of scrums
+NOTE-0082,2026-02-09,Scrum of Scrums,Victor Nguyen,Completed assigned story,Retest defect,QA environment unstable,Escalate if not resolved in 2 days
+NOTE-0083,2026-02-19,Risk Review,Maya Patel,Updated test cases,Work on next story,Security approval pending,PM follow-up required
+NOTE-0084,2026-03-12,Scrum of Scrums,Sofia Garcia,Validated defect fix,Work on next story,Waiting for API details,Escalate if not resolved in 2 days
+NOTE-0085,2026-04-30,Risk Review,Jordan Smith,Completed assigned story,Update status report,None,No action
+NOTE-0086,2026-05-27,Risk Review,Aarav Mehta,Completed assigned story,Complete code review,Vendor response delayed,No action
+NOTE-0087,2026-05-20,Risk Review,Aarav Mehta,Updated test cases,Retest defect,None,No action
+NOTE-0088,2026-05-30,Daily Standup,Lisa Chen,Continued development,Complete code review,QA environment unstable,Discuss in scrum of scrums
+NOTE-0089,2026-02-20,Risk Review,Ravi Kulkarni,Completed assigned story,Complete code review,Waiting for API details,Escalate if not resolved in 2 days
+NOTE-0090,2026-05-31,Scrum of Scrums,Carlos Vega,Prepared deployment notes,Complete code review,Security approval pending,Discuss in scrum of scrums
+NOTE-0091,2026-01-12,Daily Standup,Lisa Chen,Validated defect fix,Retest defect,None,No action
+NOTE-0092,2026-04-04,Scrum of Scrums,Ahmed Khan,Completed assigned story,Follow up on dependency,Waiting for API details,PM follow-up required
+NOTE-0093,2026-06-08,Risk Review,Carlos Vega,Updated test cases,Update status report,Test data unavailable,Discuss in scrum of scrums
+NOTE-0094,2026-04-29,Daily Standup,Neha Rao,Validated defect fix,Complete code review,Vendor response delayed,Escalate if not resolved in 2 days
+NOTE-0095,2026-02-10,Scrum of Scrums,Priya Shah,Updated test cases,Work on next story,Security approval pending,Escalate if not resolved in 2 days
+NOTE-0096,2026-01-20,Daily Standup,Anika Desai,Prepared deployment notes,Work on next story,Security approval pending,Escalate if not resolved in 2 days
+NOTE-0097,2026-05-19,Sprint Planning,Lisa Chen,Prepared deployment notes,Complete code review,Test data unavailable,Escalate if not resolved in 2 days
+NOTE-0098,2026-03-28,Scrum of Scrums,Carlos Vega,Validated defect fix,Follow up on dependency,Security approval pending,Discuss in scrum of scrums
+NOTE-0099,2026-04-26,Sprint Planning,Sofia Garcia,Completed assigned story,Follow up on dependency,None,No action
+NOTE-0100,2026-03-28,Sprint Planning,Ravi Kulkarni,Validated defect fix,Follow up on dependency,Security approval pending,Escalate if not resolved in 2 days
+NOTE-0101,2026-01-19,Scrum of Scrums,Ravi Kulkarni,Completed assigned story,Retest defect,None,PM follow-up required
+NOTE-0102,2026-06-18,Daily Standup,Meera Iyer,Prepared deployment notes,Work on next story,Vendor response delayed,No action
+NOTE-0103,2026-03-23,Risk Review,Sofia Garcia,Prepared deployment notes,Work on next story,Waiting for API details,Discuss in scrum of scrums
+NOTE-0104,2026-05-15,Risk Review,Ravi Kulkarni,Completed assigned story,Complete code review,Waiting for API details,No action
+NOTE-0105,2026-05-02,Risk Review,Carlos Vega,Completed assigned story,Complete code review,Waiting for API details,Discuss in scrum of scrums
+NOTE-0106,2026-02-26,Daily Standup,Lisa Chen,Completed assigned story,Follow up on dependency,Vendor response delayed,PM follow-up required
+NOTE-0107,2026-02-03,Daily Standup,Anika Desai,Continued development,Retest defect,QA environment unstable,PM follow-up required
+NOTE-0108,2026-04-14,Risk Review,Victor Nguyen,Updated test cases,Work on next story,Waiting for API details,PM follow-up required
+NOTE-0109,2026-02-10,Risk Review,Lisa Chen,Updated test cases,Update status report,Waiting for API details,Escalate if not resolved in 2 days
+NOTE-0110,2026-02-26,Risk Review,Anika Desai,Updated test cases,Work on next story,Vendor response delayed,Discuss in scrum of scrums
+NOTE-0111,2026-04-20,Scrum of Scrums,Sofia Garcia,Updated test cases,Retest defect,QA environment unstable,No action
+NOTE-0112,2026-06-14,Daily Standup,Maya Patel,Updated test cases,Complete code review,Security approval pending,PM follow-up required
+NOTE-0113,2026-01-23,Daily Standup,Ahmed Khan,Continued development,Follow up on dependency,None,No action
+NOTE-0114,2026-02-20,Scrum of Scrums,Ravi Kulkarni,Validated defect fix,Follow up on dependency,QA environment unstable,Escalate if not resolved in 2 days
+NOTE-0115,2026-05-22,Risk Review,Ethan Miller,Completed assigned story,Work on next story,QA environment unstable,Discuss in scrum of scrums
+NOTE-0116,2026-02-25,Sprint Planning,Neha Rao,Continued development,Complete code review,Test data unavailable,No action
+NOTE-0117,2026-05-05,Daily Standup,Daniel Kim,Continued development,Work on next story,None,Discuss in scrum of scrums
+NOTE-0118,2026-02-21,Daily Standup,Neha Rao,Continued development,Follow up on dependency,Vendor response delayed,Escalate if not resolved in 2 days
+NOTE-0119,2026-04-27,Sprint Planning,Maya Patel,Prepared deployment notes,Work on next story,Waiting for API details,PM follow-up required
+NOTE-0120,2026-02-27,Daily Standup,Maya Patel,Prepared deployment notes,Work on next story,QA environment unstable,PM follow-up required

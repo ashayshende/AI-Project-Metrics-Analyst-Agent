@@ -1,0 +1,81 @@
+raid_id,type,category,description,probability,impact,status,owner,created_date,target_resolution_date,mitigation_plan,rag_status
+RAID-001,Risk,Scope,Scope concern may impact stakeholder sign-off,High,High,Closed,Maya Patel,2026-05-13,2026-06-25,Schedule working session,Red
+RAID-002,Issue,Quality,Quality concern may impact quality gate,Medium,Medium,Open,Priya Shah,2026-05-18,2026-06-22,Create mitigation plan,Green
+RAID-003,Decision,Security,Security concern may impact quality gate,High,Low,Closed,Priya Shah,2026-05-01,2026-05-28,Create mitigation plan,Red
+RAID-004,Decision,Resource,Resource concern may impact integration readiness,Medium,High,Mitigation In Progress,Priya Shah,2026-05-14,2026-05-25,Confirm dependency date,Green
+RAID-005,Assumption,Dependency,Dependency concern may impact quality gate,Medium,High,Escalated,Maya Patel,2026-05-22,2026-06-13,Create mitigation plan,Green
+RAID-006,Issue,Security,Security concern may impact sprint commitment,Medium,High,Accepted,Maya Patel,2026-01-25,2026-02-27,Monitor daily,Green
+RAID-007,Risk,Security,Security concern may impact sprint commitment,Medium,High,Closed,Priya Shah,2026-02-04,2026-03-09,Add buffer,Green
+RAID-008,Decision,Environment,Environment concern may impact quality gate,Low,High,Closed,Priya Shah,2026-02-16,2026-02-27,Add buffer,Red
+RAID-009,Risk,Vendor,Vendor concern may impact release timeline,High,Medium,Open,Priya Shah,2026-05-27,2026-06-18,Schedule working session,Amber
+RAID-010,Assumption,Environment,Environment concern may impact integration readiness,High,Medium,Closed,Daniel Kim,2026-04-29,2026-06-01,Escalate to leadership,Red
+RAID-011,Assumption,Schedule,Schedule concern may impact integration readiness,High,Low,Open,Maya Patel,2026-02-20,2026-04-05,Create mitigation plan,Amber
+RAID-012,Issue,Scope,Scope concern may impact quality gate,High,High,Mitigation In Progress,Maya Patel,2026-02-19,2026-03-30,Create mitigation plan,Green
+RAID-013,Assumption,Environment,Environment concern may impact quality gate,High,High,Escalated,Maya Patel,2026-05-29,2026-07-08,Create mitigation plan,Green
+RAID-014,Assumption,Quality,Quality concern may impact release timeline,High,High,Open,Maya Patel,2026-02-10,2026-02-19,Create mitigation plan,Green
+RAID-015,Assumption,Dependency,Dependency concern may impact quality gate,Medium,Medium,Mitigation In Progress,Daniel Kim,2026-02-04,2026-03-01,Monitor daily,Green
+RAID-016,Risk,Dependency,Dependency concern may impact stakeholder sign-off,Low,Low,Escalated,Priya Shah,2026-03-17,2026-04-02,Confirm dependency date,Red
+RAID-017,Decision,Quality,Quality concern may impact integration readiness,Medium,Low,Mitigation In Progress,Daniel Kim,2026-02-23,2026-03-02,Escalate to leadership,Amber
+RAID-018,Decision,Scope,Scope concern may impact integration readiness,High,High,Accepted,Maya Patel,2026-03-21,2026-04-04,Create mitigation plan,Green
+RAID-019,Risk,Vendor,Vendor concern may impact sprint commitment,High,High,Open,Daniel Kim,2026-02-09,2026-03-05,Monitor daily,Amber
+RAID-020,Assumption,Scope,Scope concern may impact release timeline,Medium,Medium,Mitigation In Progress,Maya Patel,2026-02-14,2026-03-25,Monitor daily,Red
+RAID-021,Risk,Schedule,Schedule concern may impact sprint commitment,Low,High,Closed,Priya Shah,2026-05-18,2026-06-14,Confirm dependency date,Amber
+RAID-022,Decision,Dependency,Dependency concern may impact quality gate,Medium,Medium,Open,Priya Shah,2026-03-02,2026-03-21,Escalate to leadership,Red
+RAID-023,Risk,Environment,Environment concern may impact integration readiness,High,High,Open,Daniel Kim,2026-01-27,2026-03-08,Confirm dependency date,Green
+RAID-024,Issue,Environment,Environment concern may impact quality gate,Medium,High,Mitigation In Progress,Maya Patel,2026-02-19,2026-02-28,Confirm dependency date,Red
+RAID-025,Decision,Security,Security concern may impact stakeholder sign-off,Low,Medium,Closed,Maya Patel,2026-02-20,2026-03-18,Confirm dependency date,Amber
+RAID-026,Decision,Quality,Quality concern may impact integration readiness,Low,Low,Accepted,Maya Patel,2026-03-21,2026-04-03,Escalate to leadership,Red
+RAID-027,Assumption,Scope,Scope concern may impact integration readiness,Low,Medium,Accepted,Daniel Kim,2026-04-23,2026-05-07,Escalate to leadership,Amber
+RAID-028,Assumption,Quality,Quality concern may impact stakeholder sign-off,Medium,High,Open,Priya Shah,2026-05-10,2026-06-24,Add buffer,Green
+RAID-029,Decision,Environment,Environment concern may impact integration readiness,Medium,High,Mitigation In Progress,Maya Patel,2026-05-28,2026-06-24,Create mitigation plan,Green
+RAID-030,Assumption,Schedule,Schedule concern may impact integration readiness,High,Low,Mitigation In Progress,Maya Patel,2026-03-14,2026-04-21,Escalate to leadership,Red
+RAID-031,Issue,Vendor,Vendor concern may impact stakeholder sign-off,Low,High,Open,Daniel Kim,2026-02-16,2026-03-29,Monitor daily,Red
+RAID-032,Risk,Vendor,Vendor concern may impact release timeline,Low,High,Mitigation In Progress,Daniel Kim,2026-01-10,2026-02-10,Escalate to leadership,Amber
+RAID-033,Assumption,Resource,Resource concern may impact sprint commitment,Low,High,Mitigation In Progress,Maya Patel,2026-05-22,2026-06-10,Create mitigation plan,Amber
+RAID-034,Risk,Schedule,Schedule concern may impact stakeholder sign-off,High,Low,Accepted,Priya Shah,2026-03-01,2026-04-12,Confirm dependency date,Amber
+RAID-035,Issue,Resource,Resource concern may impact release timeline,Low,Medium,Mitigation In Progress,Maya Patel,2026-05-09,2026-05-18,Schedule working session,Green
+RAID-036,Risk,Scope,Scope concern may impact release timeline,Low,High,Closed,Daniel Kim,2026-04-11,2026-05-13,Schedule working session,Red
+RAID-037,Risk,Dependency,Dependency concern may impact stakeholder sign-off,Low,High,Closed,Maya Patel,2026-04-21,2026-04-29,Escalate to leadership,Red
+RAID-038,Assumption,Quality,Quality concern may impact integration readiness,Medium,High,Closed,Priya Shah,2026-03-25,2026-04-21,Monitor daily,Amber
+RAID-039,Decision,Resource,Resource concern may impact stakeholder sign-off,Medium,Medium,Mitigation In Progress,Maya Patel,2026-06-01,2026-07-08,Add buffer,Amber
+RAID-040,Decision,Security,Security concern may impact quality gate,Low,Medium,Open,Daniel Kim,2026-05-21,2026-06-29,Schedule working session,Green
+RAID-041,Decision,Resource,Resource concern may impact quality gate,High,Low,Mitigation In Progress,Maya Patel,2026-04-30,2026-05-21,Confirm dependency date,Green
+RAID-042,Issue,Scope,Scope concern may impact sprint commitment,Low,High,Accepted,Maya Patel,2026-03-25,2026-04-22,Confirm dependency date,Green
+RAID-043,Risk,Resource,Resource concern may impact integration readiness,Medium,High,Closed,Maya Patel,2026-01-26,2026-02-11,Add buffer,Amber
+RAID-044,Risk,Environment,Environment concern may impact quality gate,Low,Medium,Closed,Daniel Kim,2026-04-01,2026-04-17,Escalate to leadership,Red
+RAID-045,Assumption,Resource,Resource concern may impact integration readiness,Medium,Medium,Accepted,Daniel Kim,2026-05-10,2026-06-20,Add buffer,Red
+RAID-046,Issue,Environment,Environment concern may impact release timeline,Low,Medium,Closed,Priya Shah,2026-05-27,2026-06-08,Confirm dependency date,Red
+RAID-047,Risk,Scope,Scope concern may impact integration readiness,Low,Medium,Closed,Maya Patel,2026-02-05,2026-02-22,Escalate to leadership,Red
+RAID-048,Decision,Environment,Environment concern may impact release timeline,Low,High,Closed,Maya Patel,2026-05-19,2026-06-26,Monitor daily,Amber
+RAID-049,Issue,Vendor,Vendor concern may impact sprint commitment,High,Medium,Escalated,Maya Patel,2026-03-21,2026-04-14,Confirm dependency date,Red
+RAID-050,Issue,Security,Security concern may impact quality gate,High,High,Mitigation In Progress,Daniel Kim,2026-02-26,2026-03-28,Schedule working session,Green
+RAID-051,Issue,Environment,Environment concern may impact sprint commitment,High,Medium,Open,Maya Patel,2026-02-16,2026-03-28,Monitor daily,Green
+RAID-052,Assumption,Security,Security concern may impact release timeline,Low,High,Open,Priya Shah,2026-03-25,2026-04-13,Confirm dependency date,Amber
+RAID-053,Assumption,Resource,Resource concern may impact release timeline,Medium,High,Escalated,Priya Shah,2026-02-14,2026-02-25,Create mitigation plan,Amber
+RAID-054,Assumption,Environment,Environment concern may impact stakeholder sign-off,High,Medium,Mitigation In Progress,Daniel Kim,2026-04-24,2026-06-07,Schedule working session,Red
+RAID-055,Assumption,Resource,Resource concern may impact sprint commitment,High,Low,Open,Maya Patel,2026-02-25,2026-03-08,Confirm dependency date,Green
+RAID-056,Assumption,Vendor,Vendor concern may impact stakeholder sign-off,High,High,Closed,Daniel Kim,2026-02-06,2026-03-18,Add buffer,Green
+RAID-057,Issue,Dependency,Dependency concern may impact sprint commitment,Low,Low,Open,Maya Patel,2026-02-17,2026-02-24,Monitor daily,Amber
+RAID-058,Decision,Environment,Environment concern may impact quality gate,Low,High,Closed,Maya Patel,2026-01-24,2026-02-03,Confirm dependency date,Green
+RAID-059,Assumption,Security,Security concern may impact quality gate,Medium,Medium,Closed,Daniel Kim,2026-03-07,2026-04-18,Create mitigation plan,Red
+RAID-060,Issue,Quality,Quality concern may impact integration readiness,Low,Low,Accepted,Daniel Kim,2026-01-25,2026-03-11,Add buffer,Amber
+RAID-061,Risk,Dependency,Dependency concern may impact quality gate,High,Medium,Closed,Maya Patel,2026-03-10,2026-03-24,Schedule working session,Amber
+RAID-062,Decision,Resource,Resource concern may impact quality gate,High,High,Closed,Priya Shah,2026-04-23,2026-05-13,Schedule working session,Green
+RAID-063,Assumption,Quality,Quality concern may impact release timeline,Medium,High,Open,Maya Patel,2026-02-24,2026-03-31,Create mitigation plan,Red
+RAID-064,Decision,Security,Security concern may impact release timeline,Medium,Low,Escalated,Daniel Kim,2026-01-08,2026-02-22,Schedule working session,Amber
+RAID-065,Decision,Security,Security concern may impact integration readiness,High,Low,Closed,Priya Shah,2026-03-16,2026-03-26,Add buffer,Red
+RAID-066,Issue,Dependency,Dependency concern may impact sprint commitment,Low,Medium,Open,Priya Shah,2026-05-24,2026-06-06,Add buffer,Green
+RAID-067,Assumption,Scope,Scope concern may impact sprint commitment,High,High,Open,Daniel Kim,2026-01-19,2026-02-23,Confirm dependency date,Red
+RAID-068,Assumption,Dependency,Dependency concern may impact stakeholder sign-off,High,Medium,Closed,Priya Shah,2026-01-09,2026-02-06,Schedule working session,Amber
+RAID-069,Assumption,Dependency,Dependency concern may impact release timeline,Low,Low,Closed,Priya Shah,2026-04-21,2026-05-01,Add buffer,Green
+RAID-070,Risk,Dependency,Dependency concern may impact quality gate,Low,High,Escalated,Maya Patel,2026-03-16,2026-04-30,Confirm dependency date,Amber
+RAID-071,Decision,Scope,Scope concern may impact release timeline,Medium,High,Closed,Priya Shah,2026-02-04,2026-03-04,Monitor daily,Green
+RAID-072,Issue,Schedule,Schedule concern may impact release timeline,Medium,High,Escalated,Priya Shah,2026-01-27,2026-02-14,Schedule working session,Amber
+RAID-073,Issue,Resource,Resource concern may impact quality gate,High,Low,Mitigation In Progress,Priya Shah,2026-05-02,2026-05-14,Add buffer,Red
+RAID-074,Issue,Environment,Environment concern may impact sprint commitment,Medium,Low,Escalated,Maya Patel,2026-03-19,2026-04-06,Escalate to leadership,Green
+RAID-075,Assumption,Security,Security concern may impact stakeholder sign-off,High,Medium,Mitigation In Progress,Maya Patel,2026-03-21,2026-04-13,Create mitigation plan,Red
+RAID-076,Decision,Schedule,Schedule concern may impact sprint commitment,High,High,Closed,Daniel Kim,2026-05-18,2026-06-22,Confirm dependency date,Green
+RAID-077,Assumption,Resource,Resource concern may impact stakeholder sign-off,High,High,Closed,Daniel Kim,2026-04-26,2026-05-25,Schedule working session,Amber
+RAID-078,Risk,Quality,Quality concern may impact release timeline,Low,Medium,Open,Daniel Kim,2026-01-28,2026-03-08,Schedule working session,Red
+RAID-079,Decision,Vendor,Vendor concern may impact stakeholder sign-off,Low,Medium,Escalated,Priya Shah,2026-02-21,2026-03-30,Create mitigation plan,Red
+RAID-080,Assumption,Vendor,Vendor concern may impact release timeline,Low,Low,Mitigation In Progress,Priya Shah,2026-01-31,2026-03-01,Create mitigation plan,Amber

@@ -1,0 +1,14 @@
+file,column,description
+jira_issues.csv,issue_id,Unique Jira-style issue identifier
+jira_issues.csv,issue_type,"Story, Bug, Task, or Spike"
+jira_issues.csv,story_points,Estimated effort points
+jira_issues.csv,blocked_days,Number of days the issue was blocked
+jira_issues.csv,spillover_flag,Yes if issue spilled beyond expected sprint/date
+jira_issues.csv,dependency_team,"External team dependency, if any"
+sprints.csv,committed_story_points,Story points committed at sprint planning
+sprints.csv,completed_story_points,Story points completed by sprint close
+defects.csv,production_escape,Yes if defect escaped to production
+raid_log.csv,rag_status,"Green, Amber, or Red status"
+dependencies.csv,aging_days,Number of days dependency has been aging
+project_status_reports.csv,rag_status,Weekly project health status
+meeting_notes.csv,blocker,Blocker reported during meeting or standup

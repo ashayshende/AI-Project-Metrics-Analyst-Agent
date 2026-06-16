@@ -1,0 +1,13 @@
+sprint,start_date,end_date,committed_story_points,completed_story_points,spilled_story_points,sprint_goal,release,primary_team
+Sprint 01,2026-01-05,2026-01-18,85,82,3,Improve checkout reliability,Release 1,Analytics Squad
+Sprint 02,2026-01-19,2026-02-01,72,64,8,CRM workflow automation,Release 1,Payments Squad
+Sprint 03,2026-02-02,2026-02-15,85,82,3,Platform stability,Release 1,Payments Squad
+Sprint 04,2026-02-16,2026-03-01,80,65,15,Improve checkout reliability,Release 1,Payments Squad
+Sprint 05,2026-03-02,2026-03-15,65,57,8,CRM workflow automation,Release 2,Analytics Squad
+Sprint 06,2026-03-16,2026-03-29,80,80,0,Platform stability,Release 2,Payments Squad
+Sprint 07,2026-03-30,2026-04-12,85,70,15,CRM workflow automation,Release 2,CRM Squad
+Sprint 08,2026-04-13,2026-04-26,80,70,10,Improve checkout reliability,Release 2,Payments Squad
+Sprint 09,2026-04-27,2026-05-10,85,70,15,Reporting performance,Release 3,CRM Squad
+Sprint 10,2026-05-11,2026-05-24,70,62,8,Reporting performance,Release 3,Payments Squad
+Sprint 11,2026-05-25,2026-06-07,65,50,15,Improve checkout reliability,Release 3,CRM Squad
+Sprint 12,2026-06-08,2026-06-21,90,77,13,Platform stability,Release 3,CRM Squad

@@ -1,0 +1,16 @@
+employee_id,name,role,team,skill_area,location
+EMP001,Aarav Mehta,Developer,Payments Squad,Backend,India
+EMP002,Neha Rao,Developer,Payments Squad,Frontend,India
+EMP003,Carlos Vega,QA Engineer,Payments Squad,QA,US
+EMP004,Priya Shah,Scrum Master,Payments Squad,Agile,US
+EMP005,Ethan Miller,Developer,CRM Squad,Backend,US
+EMP006,Meera Iyer,Developer,CRM Squad,Frontend,India
+EMP007,Sofia Garcia,QA Engineer,CRM Squad,QA,Mexico
+EMP008,Daniel Kim,Product Owner,CRM Squad,Product,US
+EMP009,Ravi Kulkarni,Developer,Analytics Squad,Data,India
+EMP010,Lisa Chen,Developer,Analytics Squad,BI,US
+EMP011,Ahmed Khan,QA Engineer,Analytics Squad,QA,UAE
+EMP012,Maya Patel,Program Manager,Program Team,PMO,US
+EMP013,Jordan Smith,DevOps Engineer,Platform Team,DevOps,US
+EMP014,Victor Nguyen,Architect,Platform Team,Architecture,US
+EMP015,Anika Desai,Business Analyst,Program Team,Business Analysis,India

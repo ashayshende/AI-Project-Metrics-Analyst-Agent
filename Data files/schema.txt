@@ -1,0 +1,565 @@
+AI PROJECT METRICS ANALYST AGENT - CSV SCHEMA CONTEXT
+=========================================================
+
+Purpose:
+This document provides an LLM-ready schema description for the synthetic Jira-style CSV dataset used in the AI Project Metrics Analyst Agent project.
+
+Recommended rules for the LLM:
+- Use only the files and columns listed in this schema.
+- Do not assume columns that do not exist.
+- Do not invent external data.
+- Use pandas/Python code for calculations.
+- Use the LLM only to explain, summarize, and recommend based on calculated results.
+- If the required data is not available, clearly say what is missing.
+
+
+=========================================================
+1. jira_issues.csv
+=========================================================
+
+Purpose:
+Contains Jira-style issue-level delivery data for stories, bugs, tasks, and spikes. This is the main file for analyzing sprint progress, workload, blockers, spillover, issue status, dependencies, and delivery risk.
+
+Columns:
+
+issue_id
+- Unique identifier for each Jira-style issue, for example PROJ-0001.
+- Use this as the primary key for issue-level analysis and for linking with dependency or defect data.
+
+issue_type
+- Type of work item, such as Story, Bug, Task, or Spike.
+- Use this to filter or group work by delivery type.
+
+summary
+- Short textual description of the issue.
+- Useful for displaying readable context in answers, but not usually used for numeric calculations.
+
+component
+- Application or functional area affected by the issue, such as Billing, CRM, Reporting, or API Gateway.
+- Use this for component-level risk, defect, and workload analysis.
+
+priority
+- Business or delivery priority of the issue, such as Low, Medium, High, or Critical.
+- Use this to identify high-priority open work or urgent risks.
+
+status
+- Current workflow status of the issue, such as To Do, In Progress, Blocked, Code Review, QA, Done, or Deferred.
+- Use this to determine open work, completed work, blocked work, and workflow bottlenecks.
+
+assignee
+- Person currently assigned to the issue.
+- Use this for workload analysis, ownership tracking, and identifying overloaded team members.
+
+reporter
+- Person who reported or created the issue.
+- Useful for understanding demand source or stakeholder ownership.
+
+sprint
+- Sprint in which the issue is planned or tracked, for example Sprint 01.
+- Use this for sprint-level metrics, velocity, spillover, and sprint health analysis.
+
+story_points
+- Estimated effort for the issue.
+- Use this to calculate velocity, committed/completed points, open workload, and capacity-related metrics.
+
+created_date
+- Date when the issue was created.
+- Use this for lead time calculations and aging analysis.
+
+start_date
+- Date when work started on the issue.
+- Use this for cycle time calculations.
+
+resolved_date
+- Date when the issue was completed or resolved. Blank for unresolved/open issues.
+- Use this for cycle time, lead time, and completion analysis.
+
+due_date
+- Expected completion date for the issue.
+- Use this to identify overdue issues or potential spillover risk.
+
+blocked_days
+- Number of days the issue was blocked.
+- Use this to identify aging blockers and blocker impact on delivery.
+
+spillover_flag
+- Indicates whether the issue spilled over beyond the expected sprint or due date. Values are typically Yes or No.
+- Use this for sprint predictability and planning analysis.
+
+defect_source
+- Source of defect discovery, such as QA, UAT, Production, or None.
+- Mainly relevant for bug records. Use this for quality and defect leakage analysis.
+
+dependency_team
+- External or cross-functional team dependency, such as API Team, Security Team, Vendor Team, or None.
+- Use this to identify dependency-driven risks and delays.
+
+epic_id
+- Parent epic identifier associated with the issue.
+- Use this to group related work under broader initiatives.
+
+labels
+- Tags or labels associated with the issue, such as release-critical, customer-impact, tech-debt, or performance.
+- Use this for filtering special categories of work.
+
+business_value
+- Numeric value representing business importance or value of the issue.
+- Use this to prioritize analysis of high-value work.
+
+acceptance_criteria_ready
+- Indicates whether acceptance criteria are ready, usually Yes or No.
+- Use this to identify readiness issues that may affect sprint execution.
+
+qa_status
+- QA progress or outcome for the issue, such as Not Started, In Progress, Passed, Failed, or N/A.
+- Use this to assess quality readiness and testing bottlenecks.
+
+
+=========================================================
+2. sprints.csv
+=========================================================
+
+Purpose:
+Contains sprint-level summary data. This is the best file for analyzing sprint velocity, commitment versus completion, spillover, sprint goals, release association, and sprint-level predictability.
+
+Columns:
+
+sprint
+- Sprint identifier, for example Sprint 01.
+- Use this as the sprint-level key and to join with jira_issues.csv.
+
+start_date
+- Start date of the sprint.
+- Use this for sprint timeline and trend analysis.
+
+end_date
+- End date of the sprint.
+- Use this to identify sprint duration and chronological ordering.
+
+committed_story_points
+- Story points committed during sprint planning.
+- Use this to compare planned versus completed work.
+
+completed_story_points
+- Story points completed by the end of the sprint.
+- This is the main measure of sprint velocity.
+
+spilled_story_points
+- Story points not completed during the sprint.
+- Use this for spillover and predictability analysis.
+
+sprint_goal
+- Business or delivery objective for the sprint.
+- Useful for generating qualitative sprint summaries.
+
+release
+- Release associated with the sprint, for example Release 1.
+- Use this for release-level rollups and trend analysis.
+
+primary_team
+- Main team responsible for the sprint.
+- Use this to compare delivery performance across teams.
+
+
+=========================================================
+3. defects.csv
+=========================================================
+
+Purpose:
+Contains defect-level data linked to Jira bug issues. Use this file for quality analysis, defect trends, production escapes, root cause analysis, severity analysis, and component-level quality risk.
+
+Columns:
+
+defect_id
+- Unique identifier for each defect, for example DEF-0001.
+- Use this as the primary key for defect-level analysis.
+
+linked_issue_id
+- Jira issue ID associated with the defect.
+- Use this to connect defects back to jira_issues.csv.
+
+component
+- Application or functional area where the defect occurred.
+- Use this to identify defect-prone components.
+
+severity
+- Severity of the defect, such as Minor, Major, Critical, or Blocker.
+- Use this to prioritize quality risks.
+
+source
+- Where the defect was discovered, such as QA, UAT, Production, or Regression.
+- Use this to analyze defect leakage and test effectiveness.
+
+environment
+- Environment where the defect was found, such as Dev, QA, UAT, or Prod.
+- Use this to identify where quality issues are surfacing.
+
+created_date
+- Date when the defect was created.
+- Use this for defect aging and trend analysis.
+
+resolved_date
+- Date when the defect was resolved. Blank if unresolved.
+- Use this for defect resolution time analysis.
+
+status
+- Current defect status, such as Open, In Progress, Resolved, Closed, or Deferred.
+- Use this to identify open quality risks.
+
+root_cause
+- Categorized reason for the defect, such as Requirements Gap, Code Defect, Integration Issue, Test Data Issue, or Environment Issue.
+- Use this for root-cause analysis.
+
+production_escape
+- Indicates whether the defect escaped to production, usually Yes or No.
+- Use this as a key quality risk indicator.
+
+
+=========================================================
+4. raid_log.csv
+=========================================================
+
+Purpose:
+Contains project/program RAID data: Risks, Assumptions, Issues, and Decisions. Use this file for project risk analysis, escalation tracking, mitigation review, RAG status, and PMO governance insights.
+
+Columns:
+
+raid_id
+- Unique identifier for each RAID item, for example RAID-001.
+- Use this as the primary key for RAID analysis.
+
+type
+- Type of RAID item, such as Risk, Issue, Assumption, or Decision.
+- Use this to filter risks versus issues versus decisions.
+
+category
+- Category of the RAID item, such as Schedule, Scope, Dependency, Resource, Quality, Vendor, Environment, or Security.
+- Use this to group risks by theme.
+
+description
+- Text description of the RAID item.
+- Useful for generating risk summaries and escalation narratives.
+
+probability
+- Likelihood of the risk or issue occurring, such as Low, Medium, or High.
+- Use this with impact to prioritize risks.
+
+impact
+- Potential severity of the item, such as Low, Medium, or High.
+- Use this with probability to assess risk priority.
+
+status
+- Current status of the item, such as Open, Mitigation In Progress, Escalated, Closed, or Accepted.
+- Use this to identify active or unresolved items.
+
+owner
+- Person responsible for managing the RAID item.
+- Use this for ownership and accountability analysis.
+
+created_date
+- Date when the RAID item was created.
+- Use this for aging analysis.
+
+target_resolution_date
+- Expected date by which the RAID item should be resolved or mitigated.
+- Use this to identify overdue risks/issues.
+
+mitigation_plan
+- Planned action to address or manage the RAID item.
+- Useful for recommendation and governance analysis.
+
+rag_status
+- Red/Amber/Green status assigned to the item.
+- Use this to identify high-risk items requiring attention or escalation.
+
+
+=========================================================
+5. dependencies.csv
+=========================================================
+
+Purpose:
+Contains cross-team dependency data. Use this file to analyze dependency delays, aging blockers, cross-team bottlenecks, high-impact dependencies, and release risk caused by external teams.
+
+Columns:
+
+dependency_id
+- Unique identifier for each dependency, for example DEP-001.
+- Use this as the primary key for dependency analysis.
+
+linked_issue_id
+- Jira issue ID connected to this dependency.
+- Use this to join with jira_issues.csv and understand which work item is affected.
+
+component
+- Application or functional area affected by the dependency.
+- Use this to identify components with dependency risk.
+
+dependent_team
+- Team responsible for fulfilling the dependency, such as API Team, Security Team, Vendor Team, or Infrastructure.
+- Use this to identify teams causing or owning delays.
+
+dependency_type
+- Type of dependency, such as API contract, Environment setup, Security review, Data mapping, Vendor deliverable, or Architecture approval.
+- Use this to group dependency risks by type.
+
+owner
+- Person responsible for tracking or resolving the dependency.
+- Use this for accountability and follow-up.
+
+created_date
+- Date when the dependency was created.
+- Use this for dependency aging analysis.
+
+needed_by_date
+- Date by which the dependency is needed to avoid impact.
+- Use this to identify overdue or urgent dependencies.
+
+status
+- Current dependency status, such as Not Started, In Progress, Blocked, Completed, or Delayed.
+- Use this to identify dependency health.
+
+aging_days
+- Number of days the dependency has been aging or delayed.
+- Use this to prioritize escalations.
+
+impact
+- Impact level of the dependency, such as Low, Medium, High, or Critical.
+- Use this to prioritize high-impact dependency risks.
+
+
+=========================================================
+6. project_status_reports.csv
+=========================================================
+
+Purpose:
+Contains weekly project or release status summaries. Use this file for weekly trend analysis, RAG status tracking, escalation analysis, and executive reporting.
+
+Columns:
+
+week_id
+- Unique week identifier, for example W01.
+- Use this to order and reference weekly status records.
+
+week_start_date
+- Start date of the reporting week.
+- Use this for timeline and trend analysis.
+
+release
+- Release associated with the weekly status.
+- Use this to filter or group status by release.
+
+rag_status
+- Overall weekly project health status: Green, Amber, or Red.
+- Use this for project health trend analysis.
+
+open_risks
+- Count of open risks during that reporting week.
+- Use this to assess risk load over time.
+
+open_issues
+- Count of open issues during that reporting week.
+- Use this to assess unresolved delivery problems.
+
+blocked_dependencies
+- Count of blocked dependencies during that reporting week.
+- Use this to assess dependency-driven delivery risk.
+
+summary
+- Short weekly narrative summary.
+- Useful for generating executive-level status commentary.
+
+escalation_needed
+- Indicates the type of escalation or action needed, such as Leadership review, Team-level action, No escalation, or Dependency follow-up.
+- Use this to identify weeks requiring management attention.
+
+prepared_by
+- Person who prepared the status report.
+- Useful for ownership or reporting accountability.
+
+
+=========================================================
+7. meeting_notes.csv
+=========================================================
+
+Purpose:
+Contains daily standup and meeting note data. Use this file for blocker extraction, action-item analysis, standup summarization, follow-up tracking, and meeting intelligence use cases.
+
+Columns:
+
+note_id
+- Unique identifier for each meeting note, for example NOTE-0001.
+- Use this as the primary key for meeting note records.
+
+date
+- Date of the meeting or standup update.
+- Use this for timeline and daily/weekly summarization.
+
+meeting_type
+- Type of meeting, such as Daily Standup, Scrum of Scrums, Risk Review, or Sprint Planning.
+- Use this to filter notes by meeting type.
+
+team_member
+- Person who provided the update.
+- Use this to group updates, blockers, and follow-ups by team member.
+
+yesterday_update
+- Work completed or reported from the previous day.
+- Useful for standup summaries.
+
+today_plan
+- Planned work or focus area for the current day.
+- Useful for daily planning summaries.
+
+blocker
+- Blocker reported by the team member. None means no blocker.
+- Use this to identify impediments requiring Scrum Master or PM follow-up.
+
+recommended_followup
+- Suggested follow-up action based on the blocker or update.
+- Use this to generate PM action lists.
+
+
+=========================================================
+8. team_members.csv
+=========================================================
+
+Purpose:
+Contains reference information about team members, roles, teams, skill areas, and locations. Use this file to enrich issue, dependency, meeting, or workload analysis.
+
+Columns:
+
+employee_id
+- Unique identifier for each team member.
+- Use this as the primary key for team member reference data.
+
+name
+- Full name of the team member.
+- Can be joined with assignee, owner, or team member fields in other files when names match.
+
+role
+- Role of the person, such as Developer, QA Engineer, Scrum Master, Product Owner, Program Manager, Architect, or Business Analyst.
+- Use this to analyze workload or ownership by role.
+
+team
+- Team or squad to which the person belongs, such as Payments Squad, CRM Squad, Analytics Squad, Platform Team, or Program Team.
+- Use this for team-level analysis.
+
+skill_area
+- Functional or technical specialization, such as Backend, Frontend, QA, Data, BI, DevOps, or Architecture.
+- Use this to identify skill-based ownership or capacity patterns.
+
+location
+- Location of the team member, such as US, India, Mexico, or UAE.
+- Use this for distributed team analysis if needed.
+
+
+=========================================================
+SUGGESTED RELATIONSHIPS BETWEEN FILES
+=========================================================
+
+jira_issues.sprint -> sprints.sprint
+- Use this to connect issue-level data with sprint-level commitment/completion data.
+
+defects.linked_issue_id -> jira_issues.issue_id
+- Use this to connect defects to Jira issues.
+
+dependencies.linked_issue_id -> jira_issues.issue_id
+- Use this to connect dependencies to affected Jira issues.
+
+jira_issues.assignee -> team_members.name
+- Use this to enrich issue workload analysis with team member role, team, skill area, and location.
+
+dependencies.owner -> team_members.name
+- Use this to identify dependency ownership and team/role context.
+
+raid_log.owner -> team_members.name
+- Use this to identify RAID item ownership and role/team context.
+
+meeting_notes.team_member -> team_members.name
+- Use this to connect standup updates to team member role, team, skill area, and location.
+
+project_status_reports.release -> sprints.release
+- Use this to connect weekly status reports with sprint/release-level progress.
+
+
+=========================================================
+SUGGESTED COMMON METRICS FROM THIS SCHEMA
+=========================================================
+
+Sprint velocity
+- Source: sprints.csv
+- Calculation: Use completed_story_points by sprint.
+
+Sprint spillover
+- Source: sprints.csv
+- Calculation: Use spilled_story_points. Spillover rate = spilled_story_points / committed_story_points.
+
+Open workload
+- Source: jira_issues.csv
+- Calculation: Filter status != Done; group by assignee or sprint; sum story_points.
+
+Blocked work
+- Source: jira_issues.csv
+- Calculation: Filter status = Blocked or blocked_days > 0.
+
+Aging blockers
+- Source: jira_issues.csv
+- Calculation: Filter blocked_days above threshold, for example greater than 5.
+
+Defect count by component
+- Source: defects.csv
+- Calculation: Group by component; count defect_id.
+
+Production escapes
+- Source: defects.csv
+- Calculation: Filter production_escape = Yes.
+
+Defect severity distribution
+- Source: defects.csv
+- Calculation: Group by severity; count defects.
+
+Dependency delays
+- Source: dependencies.csv
+- Calculation: Filter status in ['Blocked', 'Delayed']; group by dependent_team or component.
+
+RAID risk count
+- Source: raid_log.csv
+- Calculation: Filter type = Risk; group by category, status, or rag_status.
+
+Weekly project health
+- Source: project_status_reports.csv
+- Calculation: Track rag_status, open_risks, open_issues, and blocked_dependencies over time.
+
+Standup blockers
+- Source: meeting_notes.csv
+- Calculation: Filter blocker != None; group by team_member, date, or meeting_type.
+
+Assignee workload
+- Source: jira_issues.csv and optional team_members.csv
+- Calculation: Filter open issues and group by assignee; sum story_points.
+
+
+=========================================================
+SUGGESTED LLM PROMPT CONTEXT
+=========================================================
+
+You are analyzing a synthetic Jira-style project delivery dataset for a Project Metrics Analyst Agent.
+
+Available CSV files:
+1. jira_issues.csv - issue-level Jira data for stories, bugs, tasks, spikes, status, sprint, story points, blockers, spillover, dependencies, and QA status.
+2. sprints.csv - sprint-level commitment, completion, velocity, spillover, sprint goal, release, and primary team.
+3. defects.csv - defect-level quality data linked to Jira issues.
+4. raid_log.csv - RAID log containing risks, issues, assumptions, decisions, owners, mitigation plans, and RAG status.
+5. dependencies.csv - cross-team dependency tracker linked to Jira issues.
+6. project_status_reports.csv - weekly project/release status with RAG status, open risks, open issues, blocked dependencies, and escalation need.
+7. meeting_notes.csv - standup and meeting updates with blockers and recommended follow-ups.
+8. team_members.csv - reference data for names, roles, teams, skill areas, and locations.
+
+Important rules:
+- Use only the files and columns listed in the schema.
+- Do not assume columns that do not exist.
+- Do not invent external data.
+- For numeric calculations, generate executable pandas logic.
+- Use the LLM only to explain, summarize, and recommend based on calculated results.
+- If the question requires a join, use only the relationships explicitly defined in the schema.
+- If the required data is not available, clearly say what is missing.

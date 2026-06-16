@@ -1,0 +1,91 @@
+dependency_id,linked_issue_id,component,dependent_team,dependency_type,owner,created_date,needed_by_date,status,aging_days,impact
+DEP-001,PROJ-0386,Billing,Vendor Team,Vendor deliverable,Victor Nguyen,2026-02-15,2026-03-06,Blocked,9,Critical
+DEP-002,PROJ-0130,Data Pipeline,Infrastructure,Security review,Victor Nguyen,2026-04-17,2026-05-07,Completed,0,Critical
+DEP-003,PROJ-0450,Reporting,Infrastructure,API contract,Victor Nguyen,2026-03-22,2026-03-28,Delayed,6,High
+DEP-004,PROJ-0084,Security,Security Team,Security review,Maya Patel,2026-06-01,2026-06-18,Blocked,9,Medium
+DEP-005,PROJ-0492,Billing,API Team,Security review,Maya Patel,2026-02-07,2026-03-05,In Progress,12,High
+DEP-006,PROJ-0001,CRM,Security Team,Environment setup,Daniel Kim,2026-05-02,2026-05-19,In Progress,4,Low
+DEP-007,PROJ-0224,Payments,Security Team,Environment setup,Daniel Kim,2026-02-21,2026-03-05,Completed,0,Low
+DEP-008,PROJ-0242,Security,Vendor Team,Architecture approval,Maya Patel,2026-05-07,2026-05-17,In Progress,14,Critical
+DEP-009,PROJ-0125,Payments,Vendor Team,Environment setup,Daniel Kim,2026-04-11,2026-05-12,Blocked,12,Medium
+DEP-010,PROJ-0145,API Gateway,Infrastructure,Data mapping,Priya Shah,2026-04-17,2026-05-16,In Progress,5,Critical
+DEP-011,PROJ-0312,CRM,Security Team,Security review,Daniel Kim,2026-06-04,2026-06-09,In Progress,5,Low
+DEP-012,PROJ-0040,Reporting,Security Team,Data mapping,Maya Patel,2026-06-07,2026-07-06,In Progress,0,Medium
+DEP-013,PROJ-0197,CRM,Vendor Team,Environment setup,Daniel Kim,2026-03-23,2026-04-10,Not Started,0,High
+DEP-014,PROJ-0018,User Management,Vendor Team,Environment setup,Maya Patel,2026-04-14,2026-05-10,Completed,0,Critical
+DEP-015,PROJ-0413,Payments,Data Platform,Architecture approval,Priya Shah,2026-05-17,2026-06-17,Not Started,0,Critical
+DEP-016,PROJ-0295,Security,Vendor Team,Architecture approval,Victor Nguyen,2026-01-08,2026-01-18,In Progress,0,Critical
+DEP-017,PROJ-0156,API Gateway,Data Platform,Architecture approval,Priya Shah,2026-04-17,2026-05-05,Completed,0,Critical
+DEP-018,PROJ-0365,Data Pipeline,Infrastructure,Security review,Priya Shah,2026-05-13,2026-05-29,Completed,0,Medium
+DEP-019,PROJ-0446,Payments,Security Team,API contract,Daniel Kim,2026-04-23,2026-05-15,Completed,0,High
+DEP-020,PROJ-0373,Notification,Vendor Team,API contract,Victor Nguyen,2026-02-24,2026-03-17,Completed,0,High
+DEP-021,PROJ-0236,Data Pipeline,API Team,Vendor deliverable,Daniel Kim,2026-01-15,2026-01-23,Completed,0,High
+DEP-022,PROJ-0393,Billing,Infrastructure,Security review,Maya Patel,2026-04-23,2026-05-08,Completed,0,High
+DEP-023,PROJ-0167,User Management,API Team,Vendor deliverable,Priya Shah,2026-04-06,2026-04-24,Not Started,0,High
+DEP-024,PROJ-0128,CRM,API Team,Vendor deliverable,Priya Shah,2026-01-14,2026-02-05,Completed,0,Medium
+DEP-025,PROJ-0458,User Management,Data Platform,Data mapping,Maya Patel,2026-02-11,2026-03-08,Blocked,14,Critical
+DEP-026,PROJ-0020,CRM,Infrastructure,Architecture approval,Priya Shah,2026-01-15,2026-01-22,In Progress,6,Low
+DEP-027,PROJ-0155,API Gateway,Vendor Team,API contract,Maya Patel,2026-04-01,2026-05-05,Completed,0,High
+DEP-028,PROJ-0495,Payments,Security Team,Vendor deliverable,Daniel Kim,2026-01-25,2026-02-25,Delayed,4,Medium
+DEP-029,PROJ-0111,API Gateway,Data Platform,Architecture approval,Maya Patel,2026-01-17,2026-02-02,Blocked,4,Low
+DEP-030,PROJ-0348,User Management,Data Platform,API contract,Victor Nguyen,2026-06-08,2026-06-25,Delayed,3,Low
+DEP-031,PROJ-0137,Notification,Infrastructure,Architecture approval,Daniel Kim,2026-04-21,2026-05-17,Not Started,0,Low
+DEP-032,PROJ-0167,Reporting,API Team,Vendor deliverable,Daniel Kim,2026-03-02,2026-03-14,Not Started,0,Critical
+DEP-033,PROJ-0169,Security,Vendor Team,Data mapping,Priya Shah,2026-06-04,2026-06-22,Completed,0,High
+DEP-034,PROJ-0228,CRM,Vendor Team,Architecture approval,Victor Nguyen,2026-04-02,2026-04-17,In Progress,3,Medium
+DEP-035,PROJ-0339,Payments,Vendor Team,Vendor deliverable,Daniel Kim,2026-04-14,2026-04-27,In Progress,1,Medium
+DEP-036,PROJ-0385,Data Pipeline,Vendor Team,Architecture approval,Victor Nguyen,2026-05-20,2026-06-05,In Progress,0,Medium
+DEP-037,PROJ-0290,API Gateway,Vendor Team,API contract,Daniel Kim,2026-06-03,2026-06-13,Completed,0,Critical
+DEP-038,PROJ-0068,API Gateway,Infrastructure,API contract,Priya Shah,2026-03-06,2026-03-23,Delayed,6,Medium
+DEP-039,PROJ-0092,CRM,Vendor Team,Vendor deliverable,Victor Nguyen,2026-02-28,2026-03-08,Blocked,5,Medium
+DEP-040,PROJ-0164,Data Pipeline,API Team,Architecture approval,Daniel Kim,2026-04-22,2026-05-25,Blocked,8,Critical
+DEP-041,PROJ-0388,Notification,Data Platform,Data mapping,Maya Patel,2026-03-03,2026-04-04,In Progress,14,Medium
+DEP-042,PROJ-0425,Data Pipeline,Vendor Team,Architecture approval,Maya Patel,2026-04-17,2026-05-01,Not Started,0,Low
+DEP-043,PROJ-0499,API Gateway,Vendor Team,Environment setup,Priya Shah,2026-04-13,2026-05-06,Completed,0,Medium
+DEP-044,PROJ-0042,API Gateway,API Team,Security review,Maya Patel,2026-02-09,2026-03-05,Completed,0,Medium
+DEP-045,PROJ-0047,Data Pipeline,API Team,Architecture approval,Victor Nguyen,2026-05-30,2026-06-24,Blocked,8,Medium
+DEP-046,PROJ-0448,Reporting,Security Team,Data mapping,Maya Patel,2026-02-15,2026-03-06,In Progress,5,Medium
+DEP-047,PROJ-0106,Notification,Vendor Team,Environment setup,Victor Nguyen,2026-03-21,2026-03-28,Completed,0,Medium
+DEP-048,PROJ-0057,Data Pipeline,Security Team,Environment setup,Victor Nguyen,2026-02-19,2026-03-10,Blocked,11,Low
+DEP-049,PROJ-0347,API Gateway,Infrastructure,Data mapping,Victor Nguyen,2026-01-06,2026-02-03,Not Started,0,Low
+DEP-050,PROJ-0367,Security,API Team,Architecture approval,Priya Shah,2026-04-21,2026-05-26,In Progress,7,Critical
+DEP-051,PROJ-0425,Billing,Data Platform,Data mapping,Victor Nguyen,2026-01-20,2026-02-03,Completed,0,Critical
+DEP-052,PROJ-0135,Payments,Security Team,Security review,Victor Nguyen,2026-02-05,2026-02-13,Not Started,0,High
+DEP-053,PROJ-0248,Reporting,Data Platform,API contract,Daniel Kim,2026-02-10,2026-03-16,In Progress,10,Low
+DEP-054,PROJ-0386,Reporting,Data Platform,Security review,Daniel Kim,2026-05-02,2026-06-04,Completed,0,Critical
+DEP-055,PROJ-0133,User Management,Infrastructure,API contract,Maya Patel,2026-03-30,2026-04-29,Blocked,2,High
+DEP-056,PROJ-0289,Data Pipeline,Data Platform,Security review,Maya Patel,2026-01-11,2026-01-23,Completed,0,High
+DEP-057,PROJ-0151,CRM,Security Team,Environment setup,Daniel Kim,2026-05-06,2026-06-02,In Progress,13,Critical
+DEP-058,PROJ-0436,Reporting,Infrastructure,Security review,Maya Patel,2026-03-11,2026-04-05,In Progress,9,Low
+DEP-059,PROJ-0382,Security,Vendor Team,Data mapping,Maya Patel,2026-03-12,2026-03-28,Completed,0,High
+DEP-060,PROJ-0161,Security,Data Platform,Data mapping,Victor Nguyen,2026-02-13,2026-03-08,Completed,0,Medium
+DEP-061,PROJ-0460,API Gateway,API Team,Architecture approval,Priya Shah,2026-05-19,2026-06-08,In Progress,5,Medium
+DEP-062,PROJ-0143,Payments,Security Team,Security review,Victor Nguyen,2026-03-25,2026-04-05,In Progress,7,Low
+DEP-063,PROJ-0104,Data Pipeline,API Team,Data mapping,Priya Shah,2026-05-19,2026-06-21,In Progress,5,Low
+DEP-064,PROJ-0434,Security,API Team,API contract,Victor Nguyen,2026-03-15,2026-04-06,Delayed,9,Medium
+DEP-065,PROJ-0094,Reporting,Security Team,Architecture approval,Victor Nguyen,2026-03-08,2026-03-21,Completed,0,Medium
+DEP-066,PROJ-0143,Payments,Security Team,Architecture approval,Priya Shah,2026-01-15,2026-02-08,In Progress,14,Medium
+DEP-067,PROJ-0117,Reporting,Infrastructure,Vendor deliverable,Victor Nguyen,2026-05-18,2026-06-01,Not Started,0,Critical
+DEP-068,PROJ-0027,Data Pipeline,API Team,Environment setup,Victor Nguyen,2026-01-30,2026-02-21,Completed,0,Low
+DEP-069,PROJ-0052,Security,Infrastructure,Environment setup,Victor Nguyen,2026-04-28,2026-05-05,Blocked,4,Low
+DEP-070,PROJ-0058,Notification,Security Team,Vendor deliverable,Victor Nguyen,2026-06-02,2026-06-20,Completed,0,Low
+DEP-071,PROJ-0139,Notification,Security Team,Security review,Victor Nguyen,2026-03-10,2026-04-08,In Progress,8,High
+DEP-072,PROJ-0128,Data Pipeline,Data Platform,Architecture approval,Daniel Kim,2026-03-22,2026-04-04,Completed,0,Critical
+DEP-073,PROJ-0250,Billing,Data Platform,Vendor deliverable,Victor Nguyen,2026-02-02,2026-03-03,Delayed,7,Medium
+DEP-074,PROJ-0345,User Management,API Team,Data mapping,Daniel Kim,2026-02-19,2026-02-26,Completed,0,Medium
+DEP-075,PROJ-0119,Reporting,Data Platform,Vendor deliverable,Daniel Kim,2026-02-23,2026-03-24,Not Started,0,High
+DEP-076,PROJ-0154,Reporting,Infrastructure,Architecture approval,Maya Patel,2026-05-20,2026-06-09,Not Started,0,High
+DEP-077,PROJ-0403,CRM,Security Team,Vendor deliverable,Maya Patel,2026-02-14,2026-02-25,Completed,0,High
+DEP-078,PROJ-0404,API Gateway,Data Platform,Environment setup,Daniel Kim,2026-05-17,2026-06-06,Completed,0,Critical
+DEP-079,PROJ-0171,Data Pipeline,Data Platform,Data mapping,Daniel Kim,2026-03-23,2026-04-08,Not Started,0,Critical
+DEP-080,PROJ-0003,API Gateway,API Team,Data mapping,Daniel Kim,2026-05-29,2026-06-15,Completed,0,Medium
+DEP-081,PROJ-0420,Reporting,Security Team,Architecture approval,Daniel Kim,2026-05-01,2026-05-30,In Progress,4,High
+DEP-082,PROJ-0196,Data Pipeline,Infrastructure,Vendor deliverable,Maya Patel,2026-01-11,2026-01-26,In Progress,12,Medium
+DEP-083,PROJ-0055,Payments,Security Team,Environment setup,Daniel Kim,2026-05-13,2026-06-01,Completed,0,Critical
+DEP-084,PROJ-0485,Billing,Vendor Team,Architecture approval,Victor Nguyen,2026-06-05,2026-06-25,Delayed,3,High
+DEP-085,PROJ-0052,Billing,Data Platform,Security review,Daniel Kim,2026-06-09,2026-07-02,In Progress,7,High
+DEP-086,PROJ-0384,Payments,Data Platform,Architecture approval,Victor Nguyen,2026-02-02,2026-02-22,Not Started,0,Medium
+DEP-087,PROJ-0103,Security,API Team,Data mapping,Maya Patel,2026-02-12,2026-03-07,In Progress,5,High
+DEP-088,PROJ-0354,Billing,Security Team,API contract,Daniel Kim,2026-05-27,2026-06-17,Completed,0,High
+DEP-089,PROJ-0095,Data Pipeline,Vendor Team,Environment setup,Victor Nguyen,2026-04-29,2026-05-27,Completed,0,High
+DEP-090,PROJ-0361,User Management,Data Platform,Vendor deliverable,Priya Shah,2026-03-31,2026-04-11,Completed,0,Medium

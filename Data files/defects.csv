@@ -1,0 +1,181 @@
+defect_id,linked_issue_id,component,severity,source,environment,created_date,resolved_date,status,root_cause,production_escape
+DEF-0001,PROJ-0102,Billing,Major,QA,QA,3/15/26,3/26/26,Closed,Requirements Gap,Yes
+DEF-0002,PROJ-0400,CRM,Major,UAT,Prod,5/1/26,5/3/26,Resolved,Requirements Gap,Yes
+DEF-0003,PROJ-0073,Notification,Minor,UAT,QA,4/11/26,,In Progress,Environment Issue,Yes
+DEF-0004,PROJ-0372,Notification,Major,UAT,UAT,6/10/26,6/21/26,Closed,Integration Issue,No
+DEF-0005,PROJ-0331,API Gateway,Critical,Regression,QA,3/3/26,,Open,Code Defect,Yes
+DEF-0006,PROJ-0327,User Management,Major,Regression,Dev,4/6/26,,Deferred,Requirements Gap,No
+DEF-0007,PROJ-0389,Data Pipeline,Major,Regression,UAT,6/14/26,6/17/26,Resolved,Code Defect,No
+DEF-0008,PROJ-0128,Reporting,Major,QA,Dev,5/13/26,,In Progress,Code Defect,Yes
+DEF-0009,PROJ-0389,Data Pipeline,Major,Production,Prod,6/19/26,,In Progress,Code Defect,No
+DEF-0010,PROJ-0298,Reporting,Critical,Regression,Prod,5/22/26,,Open,Environment Issue,Yes
+DEF-0011,PROJ-0102,Billing,Blocker,Production,Dev,3/7/26,3/27/26,Resolved,Test Data Issue,Yes
+DEF-0012,PROJ-0251,Billing,Major,QA,QA,2/2/26,2/4/26,Closed,Environment Issue,No
+DEF-0013,PROJ-0126,User Management,Minor,Regression,Dev,2/2/26,,In Progress,Code Defect,No
+DEF-0014,PROJ-0435,Security,Major,Regression,Dev,6/13/26,6/25/26,Closed,Requirements Gap,No
+DEF-0015,PROJ-0372,Notification,Critical,UAT,Prod,5/25/26,6/7/26,Closed,Integration Issue,No
+DEF-0016,PROJ-0194,Billing,Major,Regression,Dev,2/12/26,,Deferred,Integration Issue,No
+DEF-0017,PROJ-0029,CRM,Major,UAT,UAT,6/11/26,,In Progress,Environment Issue,No
+DEF-0018,PROJ-0320,Security,Critical,Regression,QA,1/28/26,2/9/26,Resolved,Requirements Gap,No
+DEF-0019,PROJ-0435,Security,Major,Production,UAT,5/30/26,,Deferred,Code Defect,No
+DEF-0020,PROJ-0124,API Gateway,Minor,Regression,Prod,6/9/26,,In Progress,Environment Issue,No
+DEF-0021,PROJ-0343,Billing,Minor,Regression,UAT,1/25/26,,In Progress,Integration Issue,No
+DEF-0022,PROJ-0139,Security,Major,UAT,Prod,5/1/26,5/17/26,Closed,Integration Issue,Yes
+DEF-0023,PROJ-0308,Security,Critical,UAT,Dev,5/17/26,6/4/26,Closed,Environment Issue,Yes
+DEF-0024,PROJ-0124,API Gateway,Minor,Regression,QA,6/17/26,6/28/26,Closed,Test Data Issue,No
+DEF-0025,PROJ-0093,Reporting,Critical,Regression,QA,4/21/26,5/8/26,Resolved,Test Data Issue,Yes
+DEF-0026,PROJ-0311,Security,Critical,UAT,Prod,3/18/26,,Open,Environment Issue,No
+DEF-0027,PROJ-0320,Security,Minor,UAT,Dev,1/16/26,,In Progress,Integration Issue,No
+DEF-0028,PROJ-0018,Billing,Critical,QA,Prod,3/13/26,3/30/26,Closed,Test Data Issue,No
+DEF-0029,PROJ-0237,Data Pipeline,Major,Production,Dev,4/23/26,5/11/26,Resolved,Code Defect,No
+DEF-0030,PROJ-0246,Billing,Major,Regression,Prod,1/25/26,,In Progress,Integration Issue,Yes
+DEF-0031,PROJ-0354,Payments,Critical,QA,Dev,1/25/26,2/4/26,Resolved,Requirements Gap,No
+DEF-0032,PROJ-0339,CRM,Minor,QA,Prod,2/26/26,3/12/26,Closed,Environment Issue,Yes
+DEF-0033,PROJ-0404,Security,Minor,Regression,Prod,5/8/26,5/22/26,Closed,Requirements Gap,No
+DEF-0034,PROJ-0431,Notification,Major,Regression,Prod,2/4/26,,Deferred,Test Data Issue,No
+DEF-0035,PROJ-0475,CRM,Major,Production,UAT,1/12/26,1/29/26,Closed,Test Data Issue,Yes
+DEF-0036,PROJ-0150,Payments,Minor,QA,QA,2/28/26,3/14/26,Closed,Integration Issue,Yes
+DEF-0037,PROJ-0409,Payments,Minor,Regression,QA,6/1/26,6/12/26,Resolved,Environment Issue,No
+DEF-0038,PROJ-0137,Notification,Critical,Regression,QA,2/27/26,3/1/26,Closed,Test Data Issue,Yes
+DEF-0039,PROJ-0132,Data Pipeline,Minor,UAT,Dev,4/16/26,5/3/26,Closed,Code Defect,Yes
+DEF-0040,PROJ-0097,Security,Critical,Production,QA,6/29/26,7/12/26,Resolved,Integration Issue,No
+DEF-0041,PROJ-0073,Notification,Minor,UAT,Dev,3/22/26,,Open,Environment Issue,Yes
+DEF-0042,PROJ-0291,User Management,Critical,UAT,Prod,4/7/26,4/8/26,Resolved,Integration Issue,No
+DEF-0043,PROJ-0150,Payments,Minor,UAT,Prod,3/20/26,3/30/26,Closed,Integration Issue,Yes
+DEF-0044,PROJ-0036,Notification,Minor,QA,Dev,4/7/26,,Open,Requirements Gap,No
+DEF-0045,PROJ-0457,Billing,Minor,Production,QA,4/18/26,,Open,Requirements Gap,No
+DEF-0046,PROJ-0280,Data Pipeline,Major,Regression,Dev,1/21/26,1/28/26,Closed,Test Data Issue,No
+DEF-0047,PROJ-0274,User Management,Major,Regression,UAT,6/11/26,,Open,Test Data Issue,No
+DEF-0048,PROJ-0135,API Gateway,Minor,QA,Dev,3/23/26,,Open,Integration Issue,No
+DEF-0049,PROJ-0272,Security,Minor,Production,Dev,2/8/26,2/9/26,Resolved,Code Defect,Yes
+DEF-0050,PROJ-0020,Security,Major,UAT,QA,5/12/26,,Open,Integration Issue,No
+DEF-0051,PROJ-0450,Notification,Minor,QA,QA,5/3/26,,Open,Integration Issue,No
+DEF-0052,PROJ-0272,Security,Major,Production,Prod,1/26/26,,Deferred,Test Data Issue,No
+DEF-0053,PROJ-0282,User Management,Minor,Production,Prod,3/5/26,3/14/26,Closed,Requirements Gap,Yes
+DEF-0054,PROJ-0400,CRM,Critical,Regression,Prod,5/13/26,5/19/26,Resolved,Test Data Issue,No
+DEF-0055,PROJ-0320,Security,Major,QA,Prod,1/27/26,,In Progress,Test Data Issue,No
+DEF-0056,PROJ-0298,Reporting,Major,QA,UAT,5/18/26,5/21/26,Resolved,Environment Issue,No
+DEF-0057,PROJ-0188,API Gateway,Major,QA,Dev,5/30/26,6/16/26,Closed,Code Defect,No
+DEF-0058,PROJ-0246,Billing,Minor,Production,UAT,1/19/26,1/22/26,Resolved,Code Defect,No
+DEF-0059,PROJ-0097,Security,Minor,Production,QA,6/9/26,,In Progress,Test Data Issue,Yes
+DEF-0060,PROJ-0400,CRM,Minor,Production,QA,4/29/26,5/17/26,Closed,Environment Issue,No
+DEF-0061,PROJ-0092,Payments,Major,QA,Prod,5/12/26,,In Progress,Test Data Issue,No
+DEF-0062,PROJ-0409,Payments,Minor,Regression,Prod,5/19/26,,In Progress,Requirements Gap,No
+DEF-0063,PROJ-0238,Security,Minor,Production,Prod,6/4/26,,Open,Code Defect,Yes
+DEF-0064,PROJ-0018,Billing,Critical,QA,Prod,3/13/26,,Open,Integration Issue,No
+DEF-0065,PROJ-0424,Billing,Major,QA,UAT,3/13/26,,Open,Requirements Gap,No
+DEF-0066,PROJ-0267,CRM,Critical,Production,UAT,5/9/26,5/23/26,Closed,Integration Issue,No
+DEF-0067,PROJ-0057,Security,Major,Regression,UAT,2/24/26,3/12/26,Closed,Test Data Issue,No
+DEF-0068,PROJ-0427,CRM,Minor,Production,Dev,3/9/26,,Deferred,Requirements Gap,No
+DEF-0069,PROJ-0036,Notification,Blocker,Regression,QA,3/30/26,,Open,Code Defect,No
+DEF-0070,PROJ-0137,Notification,Critical,QA,Dev,3/3/26,3/15/26,Closed,Integration Issue,No
+DEF-0071,PROJ-0093,Reporting,Major,Regression,UAT,4/1/26,4/4/26,Closed,Code Defect,No
+DEF-0072,PROJ-0311,Security,Major,UAT,Prod,3/29/26,,Open,Test Data Issue,Yes
+DEF-0073,PROJ-0097,Security,Major,Regression,UAT,6/25/26,7/14/26,Resolved,Integration Issue,Yes
+DEF-0074,PROJ-0272,Security,Critical,QA,UAT,1/27/26,,Open,Environment Issue,No
+DEF-0075,PROJ-0342,API Gateway,Major,QA,Prod,2/21/26,2/28/26,Closed,Requirements Gap,No
+DEF-0076,PROJ-0005,User Management,Critical,UAT,Prod,4/4/26,,In Progress,Requirements Gap,No
+DEF-0077,PROJ-0140,Payments,Critical,Production,Prod,2/23/26,3/12/26,Closed,Code Defect,Yes
+DEF-0078,PROJ-0092,Payments,Major,Regression,QA,4/29/26,,In Progress,Test Data Issue,No
+DEF-0079,PROJ-0041,CRM,Blocker,QA,QA,4/20/26,4/30/26,Resolved,Test Data Issue,No
+DEF-0080,PROJ-0382,Payments,Critical,UAT,UAT,4/23/26,,In Progress,Requirements Gap,No
+DEF-0081,PROJ-0342,API Gateway,Minor,QA,UAT,2/17/26,2/26/26,Resolved,Test Data Issue,No
+DEF-0082,PROJ-0126,User Management,Major,Regression,UAT,2/11/26,2/28/26,Resolved,Integration Issue,No
+DEF-0083,PROJ-0036,Notification,Minor,UAT,Prod,4/19/26,5/3/26,Resolved,Code Defect,Yes
+DEF-0084,PROJ-0181,Billing,Major,QA,QA,6/25/26,7/12/26,Closed,Requirements Gap,No
+DEF-0085,PROJ-0093,Reporting,Major,QA,Dev,4/1/26,4/20/26,Closed,Integration Issue,No
+DEF-0086,PROJ-0440,Notification,Major,QA,QA,2/14/26,2/27/26,Closed,Integration Issue,No
+DEF-0087,PROJ-0140,Payments,Major,Production,Dev,2/10/26,2/22/26,Closed,Requirements Gap,No
+DEF-0088,PROJ-0281,Data Pipeline,Critical,UAT,QA,4/21/26,5/1/26,Closed,Integration Issue,Yes
+DEF-0089,PROJ-0041,CRM,Critical,UAT,Dev,4/17/26,,In Progress,Test Data Issue,No
+DEF-0090,PROJ-0201,Billing,Major,QA,QA,5/13/26,,In Progress,Requirements Gap,Yes
+DEF-0091,PROJ-0216,Billing,Critical,Regression,Dev,4/18/26,5/4/26,Resolved,Requirements Gap,No
+DEF-0092,PROJ-0298,Reporting,Critical,UAT,QA,5/28/26,,Deferred,Requirements Gap,No
+DEF-0093,PROJ-0189,Reporting,Major,Production,UAT,3/22/26,,In Progress,Test Data Issue,No
+DEF-0094,PROJ-0217,API Gateway,Major,Production,Prod,5/21/26,,Open,Requirements Gap,No
+DEF-0095,PROJ-0351,Notification,Minor,Regression,QA,5/9/26,5/10/26,Closed,Code Defect,No
+DEF-0096,PROJ-0280,Data Pipeline,Critical,Regression,UAT,1/10/26,,In Progress,Code Defect,Yes
+DEF-0097,PROJ-0073,Notification,Major,Production,Prod,3/26/26,4/8/26,Closed,Environment Issue,No
+DEF-0098,PROJ-0176,Security,Major,Regression,UAT,3/30/26,,In Progress,Integration Issue,No
+DEF-0099,PROJ-0031,Notification,Critical,QA,Prod,1/28/26,2/8/26,Resolved,Test Data Issue,Yes
+DEF-0100,PROJ-0500,Data Pipeline,Blocker,Regression,QA,1/10/26,,In Progress,Test Data Issue,Yes
+DEF-0101,PROJ-0126,User Management,Major,UAT,UAT,2/15/26,,Deferred,Test Data Issue,No
+DEF-0102,PROJ-0041,CRM,Minor,Production,Dev,4/21/26,,Open,Requirements Gap,No
+DEF-0103,PROJ-0193,Payments,Minor,UAT,UAT,5/12/26,5/13/26,Resolved,Integration Issue,Yes
+DEF-0104,PROJ-0343,Billing,Critical,UAT,QA,2/10/26,2/13/26,Resolved,Test Data Issue,Yes
+DEF-0105,PROJ-0455,Billing,Minor,Production,QA,4/1/26,,In Progress,Test Data Issue,No
+DEF-0106,PROJ-0234,Reporting,Major,UAT,Prod,3/9/26,3/19/26,Closed,Integration Issue,Yes
+DEF-0107,PROJ-0104,Payments,Minor,UAT,UAT,5/27/26,6/5/26,Closed,Integration Issue,No
+DEF-0108,PROJ-0189,Reporting,Major,Regression,Prod,3/17/26,4/1/26,Closed,Requirements Gap,No
+DEF-0109,PROJ-0289,Notification,Blocker,Production,Prod,4/28/26,5/15/26,Closed,Integration Issue,No
+DEF-0110,PROJ-0263,Billing,Major,QA,Prod,2/24/26,,Deferred,Requirements Gap,No
+DEF-0111,PROJ-0330,Payments,Major,UAT,UAT,3/26/26,4/14/26,Closed,Requirements Gap,No
+DEF-0112,PROJ-0102,Billing,Critical,Regression,Dev,3/5/26,3/20/26,Closed,Requirements Gap,No
+DEF-0113,PROJ-0180,Data Pipeline,Major,Production,Prod,1/15/26,,Open,Integration Issue,No
+DEF-0114,PROJ-0097,Security,Critical,QA,QA,7/2/26,7/19/26,Resolved,Environment Issue,No
+DEF-0115,PROJ-0297,Billing,Minor,UAT,UAT,5/27/26,,Deferred,Integration Issue,Yes
+DEF-0116,PROJ-0459,Notification,Major,QA,Dev,5/14/26,6/3/26,Closed,Requirements Gap,No
+DEF-0117,PROJ-0327,User Management,Minor,Regression,Dev,4/7/26,4/15/26,Resolved,Environment Issue,No
+DEF-0118,PROJ-0229,Reporting,Major,UAT,QA,5/13/26,5/23/26,Closed,Environment Issue,No
+DEF-0119,PROJ-0410,Security,Minor,UAT,Dev,4/28/26,5/18/26,Closed,Code Defect,No
+DEF-0120,PROJ-0409,Payments,Major,UAT,Prod,6/1/26,6/7/26,Closed,Test Data Issue,No
+DEF-0121,PROJ-0188,API Gateway,Major,Production,UAT,6/1/26,,Open,Test Data Issue,No
+DEF-0122,PROJ-0355,User Management,Minor,Production,Prod,3/10/26,3/24/26,Resolved,Requirements Gap,Yes
+DEF-0123,PROJ-0227,Security,Major,Regression,Dev,3/5/26,3/7/26,Resolved,Integration Issue,No
+DEF-0124,PROJ-0263,Billing,Blocker,Production,QA,3/6/26,3/7/26,Resolved,Integration Issue,Yes
+DEF-0125,PROJ-0289,Notification,Major,Production,UAT,4/26/26,5/2/26,Resolved,Test Data Issue,Yes
+DEF-0126,PROJ-0431,Notification,Critical,Production,Prod,1/24/26,,In Progress,Requirements Gap,Yes
+DEF-0127,PROJ-0272,Security,Major,UAT,UAT,2/1/26,,Deferred,Code Defect,Yes
+DEF-0128,PROJ-0199,Data Pipeline,Major,Regression,Dev,4/3/26,,Deferred,Requirements Gap,No
+DEF-0129,PROJ-0431,Notification,Minor,QA,Prod,2/12/26,,In Progress,Test Data Issue,No
+DEF-0130,PROJ-0386,Security,Critical,UAT,Dev,3/13/26,,Deferred,Code Defect,Yes
+DEF-0131,PROJ-0443,User Management,Blocker,QA,UAT,3/31/26,4/14/26,Closed,Requirements Gap,No
+DEF-0132,PROJ-0427,CRM,Critical,QA,QA,3/12/26,,Open,Integration Issue,No
+DEF-0133,PROJ-0355,User Management,Major,UAT,UAT,3/21/26,4/9/26,Resolved,Test Data Issue,No
+DEF-0134,PROJ-0344,Security,Critical,Regression,QA,5/20/26,,In Progress,Requirements Gap,Yes
+DEF-0135,PROJ-0020,Security,Minor,QA,QA,5/15/26,,Deferred,Requirements Gap,No
+DEF-0136,PROJ-0391,API Gateway,Major,Regression,QA,4/12/26,4/15/26,Resolved,Code Defect,Yes
+DEF-0137,PROJ-0410,Security,Major,UAT,Dev,4/24/26,5/6/26,Resolved,Test Data Issue,No
+DEF-0138,PROJ-0333,User Management,Minor,Production,Dev,5/11/26,5/30/26,Closed,Requirements Gap,No
+DEF-0139,PROJ-0143,Reporting,Minor,Production,UAT,6/3/26,6/14/26,Closed,Test Data Issue,Yes
+DEF-0140,PROJ-0216,Billing,Blocker,QA,QA,4/5/26,4/11/26,Closed,Environment Issue,Yes
+DEF-0141,PROJ-0281,Data Pipeline,Major,QA,Prod,4/8/26,4/10/26,Resolved,Integration Issue,Yes
+DEF-0142,PROJ-0020,Security,Major,Production,Dev,4/26/26,,In Progress,Code Defect,No
+DEF-0143,PROJ-0293,CRM,Critical,QA,QA,5/3/26,,In Progress,Test Data Issue,No
+DEF-0144,PROJ-0404,Security,Major,QA,Prod,5/25/26,5/27/26,Closed,Environment Issue,Yes
+DEF-0145,PROJ-0330,Payments,Blocker,Production,Dev,3/19/26,4/4/26,Closed,Requirements Gap,No
+DEF-0146,PROJ-0280,Data Pipeline,Major,Regression,UAT,1/26/26,,In Progress,Code Defect,No
+DEF-0147,PROJ-0459,Notification,Critical,UAT,Prod,5/15/26,,Open,Requirements Gap,Yes
+DEF-0148,PROJ-0272,Security,Major,Regression,Prod,1/21/26,2/3/26,Resolved,Environment Issue,No
+DEF-0149,PROJ-0093,Reporting,Major,Production,UAT,4/14/26,,Open,Code Defect,No
+DEF-0150,PROJ-0247,Billing,Minor,QA,QA,3/18/26,,In Progress,Test Data Issue,Yes
+DEF-0151,PROJ-0385,API Gateway,Critical,UAT,Dev,6/24/26,6/25/26,Resolved,Requirements Gap,No
+DEF-0152,PROJ-0102,Billing,Minor,Production,QA,3/7/26,,In Progress,Integration Issue,No
+DEF-0153,PROJ-0327,User Management,Major,QA,UAT,4/16/26,4/20/26,Resolved,Environment Issue,No
+DEF-0154,PROJ-0280,Data Pipeline,Critical,UAT,Prod,2/1/26,2/13/26,Closed,Integration Issue,No
+DEF-0155,PROJ-0391,API Gateway,Major,Production,UAT,4/16/26,,In Progress,Environment Issue,Yes
+DEF-0156,PROJ-0092,Payments,Major,Regression,UAT,4/26/26,,In Progress,Requirements Gap,No
+DEF-0157,PROJ-0452,Payments,Minor,UAT,Dev,3/23/26,4/9/26,Closed,Integration Issue,Yes
+DEF-0158,PROJ-0409,Payments,Minor,Regression,Prod,5/13/26,,Open,Requirements Gap,No
+DEF-0159,PROJ-0280,Data Pipeline,Major,Production,Dev,1/11/26,,In Progress,Requirements Gap,No
+DEF-0160,PROJ-0431,Notification,Critical,Regression,Prod,2/8/26,2/9/26,Resolved,Requirements Gap,No
+DEF-0161,PROJ-0140,Payments,Major,QA,UAT,2/17/26,,In Progress,Requirements Gap,Yes
+DEF-0162,PROJ-0386,Security,Critical,Production,UAT,3/17/26,4/6/26,Closed,Environment Issue,No
+DEF-0163,PROJ-0385,API Gateway,Critical,Regression,Prod,6/7/26,,In Progress,Requirements Gap,No
+DEF-0164,PROJ-0293,CRM,Blocker,Production,Prod,4/22/26,,Deferred,Test Data Issue,Yes
+DEF-0165,PROJ-0361,Notification,Minor,Regression,Prod,2/19/26,2/28/26,Closed,Code Defect,No
+DEF-0166,PROJ-0452,Payments,Major,Production,Dev,3/19/26,,In Progress,Code Defect,Yes
+DEF-0167,PROJ-0188,API Gateway,Major,Production,UAT,5/21/26,5/23/26,Resolved,Integration Issue,Yes
+DEF-0168,PROJ-0404,Security,Major,Production,UAT,5/31/26,6/4/26,Closed,Code Defect,No
+DEF-0169,PROJ-0263,Billing,Minor,Production,Prod,2/11/26,2/26/26,Resolved,Environment Issue,No
+DEF-0170,PROJ-0237,Data Pipeline,Major,Production,Dev,4/13/26,4/16/26,Resolved,Test Data Issue,No
+DEF-0171,PROJ-0176,Security,Critical,UAT,QA,4/2/26,4/11/26,Closed,Code Defect,No
+DEF-0172,PROJ-0435,Security,Minor,QA,QA,6/18/26,6/26/26,Closed,Environment Issue,No
+DEF-0173,PROJ-0311,Security,Critical,QA,UAT,3/25/26,,Open,Integration Issue,No
+DEF-0174,PROJ-0344,Security,Major,Production,Dev,5/22/26,5/24/26,Resolved,Requirements Gap,Yes
+DEF-0175,PROJ-0248,Reporting,Minor,Production,Prod,3/19/26,3/27/26,Resolved,Requirements Gap,Yes
+DEF-0176,PROJ-0246,Billing,Major,Production,UAT,1/23/26,,Open,Test Data Issue,Yes
+DEF-0177,PROJ-0219,Security,Major,UAT,UAT,4/15/26,4/25/26,Closed,Requirements Gap,No
+DEF-0178,PROJ-0459,Notification,Minor,UAT,UAT,5/18/26,5/19/26,Closed,Environment Issue,Yes
+DEF-0179,PROJ-0391,API Gateway,Critical,UAT,Prod,4/22/26,5/11/26,Resolved,Environment Issue,No
+DEF-0180,PROJ-0342,API Gateway,Critical,QA,Dev,2/24/26,,In Progress,Code Defect,Yes
