@@ -53,29 +53,14 @@ Defect analysis, Workload analysis, Velocity analysis, Backlog analysis, Release
 
 Before generating code, the agent creates a step-by-step analysis plan.
 
-The plan identifies:
-
-- Required CSV files
-- Required columns
-- Filters
-- Joins
-- Aggregations
-- Sorting logic
-- Expected output
-
+The plan identifies the Required CSV files, Required columns, Filters, Joins, Aggregations, sorting logic and expected output.
 This improves transparency and makes the reasoning process easier to inspect.
 
 ---
 
 ### 7. Plan Validation Before Code Generation
 
-The plan validator checks whether the generated plan is:
-
-- Aligned with the user question
-- Feasible using the available schema
-- Using valid files and columns
-- Sufficiently detailed for code generation
-- Free from unsupported assumptions
+The plan validator checks whether the generated plan is: Aligned with the user question, Feasible using the available schema, Using valid files and columns, Sufficiently detailed for code generation, Free from unsupported assumptions.
 
 Only approved plans are passed to the code generator.
 
@@ -84,9 +69,7 @@ Only approved plans are passed to the code generator.
 ### 8. Replanning Loop
 
 If the plan validator rejects a plan, the replanner revises it using the rejection reason.
-
 The replanning loop helps the agent recover from incomplete or incorrect plans instead of failing immediately.
-
 A maximum replan count is used to prevent infinite loops.
 
 ---
@@ -95,12 +78,7 @@ A maximum replan count is used to prevent infinite loops.
 
 The code generator creates Python/pandas code only after the plan has been approved.
 
-This ensures the generated code is based on:
-
-- The user question
-- The validated analysis plan
-- The available CSV schema
-- The actual CSV file names
+This ensures the generated code is based on the user question, validated analysis plan, available CSV schema and actual CSV files.
 
 ---
 
@@ -108,13 +86,7 @@ This ensures the generated code is based on:
 
 Before execution, the generated code is evaluated for correctness and alignment with the plan.
 
-The evaluator checks whether the code:
-
-- Uses the correct CSV files
-- Uses valid columns
-- Implements the approved plan
-- Produces the expected output
-- Avoids unsupported assumptions
+The evaluator checks whether the code uses the correct CSV files, valid columns, produces expected output.
 
 ---
 
@@ -132,54 +104,11 @@ The final analysis generator converts the execution result into a clear, busines
 
 The output is intended for project managers, scrum masters, delivery leads, and stakeholders.
 
-It focuses on:
-
-- Key findings
-- Business interpretation
-- Delivery impact
-- Potential risks
-- Suggested next steps, where appropriate
+It focuses on Key findings, Business interpretation, Delivery impact, Potential risks, Suggested next steps, where appropriate
 
 ---
 
-### 13. Transparent and Debuggable Design
-
-Because each step is separated into a node, the workflow is easier to debug.
-
-For each user question, you can inspect:
-
-- Classification result
-- Initial plan
-- Validation result
-- Rejection reason
-- Revised plan
-- Generated code
-- Code evaluation result
-- Execution output
-- Final analysis
-
-This makes the project suitable for learning, demonstration, and future extension.
-
----
-
-### 14. Modular and Extensible Architecture
-
-The solution can be extended by adding new nodes, datasets, or capabilities.
-
-Possible extensions include:
-
-- Chart generation
-- SQL database support
-- LangGraph orchestration
-- Streamlit user interface
-- Jira or Azure DevOps integration
-- Memory for prior questions
-- Automated test cases
-- More advanced analytics categories
-
----
-
-### 15. Practical Project Management Use Case
+### 13. Practical Project Management Use Case
 
 This project is not just a technical GenAI demo. It is aligned with real project/program management needs such as:
 
